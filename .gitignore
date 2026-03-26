@@ -2,6 +2,8 @@
 __pycache__/
 *.py[codz]
 *$py.class
+# setup tools
+setup.bat
 
 # C extensions
 *.so
