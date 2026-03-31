@@ -12,7 +12,7 @@ def test_login_saucedemo(page: Page):
     
     header = page.locator(".title")
     text_inside_header = header.inner_text()
-    print(f'\n[LOG] Validando se o cabeçalho "{text_inside_header}" apareceu na tela.')
+    print(f'\n[LOG] Validando se o cabeçalho apareceu na tela: "{text_inside_header}"')
     
     expect(header).to_have_text("Products")
     print("\n[LOG] Login realizado com sucesso. Encerrando o teste.")
