@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "Login Sucesso",
+    "user": "standard_user",
+    "pass": "secret_sauce",
+    "expected": "Products"
+  },
+  {
+    "scenario": "Usuário Bloqueado",
+    "user": "locked_out_user",
+    "pass": "secret_sauce",
+    "expected": "Epic sadface: Sorry, this user has been locked out."
+  },
+  {
+    "scenario": "Senha Incorreta",
+    "user": "standard_user",
+    "pass": "wrong_pass",
+    "expected": "Epic sadface: Username and password do not match any user in this service"
+  },
+  {
+    "scenario": "Usuário Inexistente",
+    "user": "non_existent_user",
+    "pass": "secret_sauce",
+    "expected": "Epic sadface: Username and password do not match any user in this service"
+  }
+]
